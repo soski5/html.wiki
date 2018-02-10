@@ -1,2 +1,0 @@
-# bienvenue dans le wiki !
-
